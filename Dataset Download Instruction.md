@@ -33,9 +33,6 @@ RSNA dataset/
 3) Submission format: for each `patientId`, produce `PredictionString` as `score x y width height` repeated per box (use `score` between 0 and 1; empty string for no findings).  
 4) Class labels: use `stage_2_detailed_class_info.csv` if you need coarse categories; detection training typically uses `Target` and boxes from `stage_2_train_labels.csv`.
 
-## Preview
-![RSNA Pneumonia header](https://storage.googleapis.com/kaggle-competitions/kaggle/9636/logos/header.png)
-
 ## Notes
 - All image files are DICOM; convert to PNG/JPEG for quick visualization if needed.
 - The provided scripts expect the stage_2 file names; adjust paths if you relocate the dataset.
